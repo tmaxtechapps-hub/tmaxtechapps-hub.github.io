@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>TMaxTech — Apps</title>
-  <meta name="description" content="TMaxTech SRL builds simple, privacy-friendly mobile apps, including Bloomie, a habit, goal and bucket list tracker for Android." />
+  <meta name="description" content="TMaxTech SRL builds simple, privacy-friendly mobile apps, including Bloomie, a habit, goal and bucket list tracker, and VDashboard, a car maintenance, fuel and expense log for Android." />
   <style>
     :root {
       --text: #1a1a1a; --muted: #666; --bg: #ffffff; --card: #f6f6fb;
@@ -34,12 +34,14 @@
       background: var(--card); border: 1px solid var(--border);
       border-radius: 16px; padding: 20px;
     }
+    .app + .app { margin-top: 16px; }
     .app-icon {
       flex: none; width: 64px; height: 64px; border-radius: 16px;
       background: linear-gradient(135deg, var(--accent), var(--accent-2));
       color: #fff; font-size: 2rem; font-weight: 700;
       display: flex; align-items: center; justify-content: center;
     }
+    .app-icon.vdashboard { background: linear-gradient(135deg, #0A6670, #14A3A8); }
     .app h3 { margin: 0 0 0.3em; font-size: 1.2rem; }
     .app p { margin-bottom: 0.8em; }
     .links { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 0.95rem; }
@@ -78,6 +80,21 @@
           <a class="button" href="https://play.google.com/store/apps/details?id=com.bloomie.habits">Get it on Google Play</a>
           <a href="https://tmaxtechapps-hub.github.io/bloomie-privacy/">Privacy Policy</a>
           <a href="https://tmaxtechapps-hub.github.io/bloomie-privacy/terms-of-service.html">Terms of Use</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="app">
+      <div class="app-icon vdashboard">V</div>
+      <div>
+        <h3>VDashboard — Car Maintenance</h3>
+        <p>Keep your car's whole story in one place: fill-ups and fuel consumption, service
+        history, repairs and expenses, plus reminders before your insurance, inspection or
+        road tax runs out. No account needed, and your car log stays on your phone.</p>
+        <div class="links">
+          <a class="button" href="https://play.google.com/store/apps/details?id=com.vdashboard.app">Get it on Google Play</a>
+          <a href="https://tmaxtechapps-hub.github.io/vdashboard-privacy/">Privacy Policy</a>
+          <a href="https://tmaxtechapps-hub.github.io/vdashboard-privacy/terms-of-service.html">Terms of Use</a>
         </div>
       </div>
     </section>
